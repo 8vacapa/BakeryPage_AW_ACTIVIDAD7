@@ -1,0 +1,93 @@
+body{
+    background-color: rgb(249, 233, 211);
+}
+header{
+    background-color: rgb(249, 233, 211);
+    display: flex;
+    flex-direction: column; /*paraq no esten de lado*/
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+}
+.img-fondo1{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#fondo1{
+    background-image: url(../img/fondo1.jpg);
+    height: 700px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#advice{
+    justify-content: center; 
+
+    background-color: rgba(253, 243, 230, 0.715);
+    text-align: center;
+    padding: 40px;
+    margin: 0px 350px 0px 350px;
+    border-radius: 20px;
+
+}
+#advice button{
+    color: white;
+    border-radius: 20px;
+    background-color: rgb(176, 93, 72);
+    border: none;
+    padding: 10px;
+}/*
+#advice button:hover{
+    background-color: rgb(249, 233, 211);
+    color: rgb(176, 93, 72);
+    border: 2px solid rgb(176, 93, 72);
+}*/
+#mensaje{
+    text-align: center;
+    margin: 200px;
+}
+.container img{
+    width: 180px;
+}
+.container button{
+    background-color: rgb(124, 77, 65);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 40px 10px 40px;
+    
+}
+.cuadro{
+    background-color: rgb(255, 243, 226);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 40px;
+}
+.cuadro img {
+    max-height: 120px; 
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: 10px; 
+}
+.visitanos {
+    background-color: rgb(255, 243, 226);
+    margin: 50px 0;              
+    padding: 80px 200px;         
+    display: flex;
+    flex-direction: row;
+    justify-content: right;  
+    align-items: center;
+}
+
+.visitanos img{
+    width: 300px;
+    margin: 10px;
+}
+/*.visitanos-flex{
+      display: flex;
+  align-items: center;
+  gap: 20px;
+}*/
